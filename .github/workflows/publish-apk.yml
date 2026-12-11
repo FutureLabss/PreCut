@@ -1,6 +1,6 @@
 # Builds, tests and signs PreCut on every push to main, then publishes the APK as this
 # repository's latest GitHub Release, which the website's download links to
-# (https://github.com/SavieJay/PreCut/releases/latest/download/PreCut.apk).
+# (https://github.com/FutureLabss/PreCut/releases/latest/download/PreCut.apk).
 #
 # Repository secrets (Settings → Secrets and variables → Actions):
 #   PRECUT_KEYSTORE_B64        the upload key, `base64 -w0 keystore/precut-upload.jks`
